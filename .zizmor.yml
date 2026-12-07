@@ -44,3 +44,9 @@ rules:
         - OSSRH_GPG_PRIVATE_KEY
         - OSSRH_TOKEN
         - OSSRH_USERNAME
+  # Workflows are pinned by .github/workflows/actions.lock. Remove once
+  # super-linter bundles zizmor >= 1.32, which reads the lockfile.
+  unpinned-uses:
+    config:
+      policies:
+        "*": ref-pin

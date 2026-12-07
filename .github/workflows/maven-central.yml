@@ -62,12 +62,12 @@ jobs:
             exit 1
           fi
           echo "VERSION=${VERSION}" >> "${GITHUB_ENV}"
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 1
           persist-credentials: false
       - name: Set up JDK
-        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        uses: actions/setup-java@v6.3.0
         with:
           distribution: temurin
           java-version: 25
@@ -75,7 +75,7 @@ jobs:
         # The build redirects the local repo to .m2/repository (see
         # -Dmaven.repo.local in MAVEN_OPTS), so cache it at the location the
         # build actually uses rather than setup-java's default ~/.m2/repository.
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        uses: actions/cache@v6.1.0
         with:
           path: .m2/repository
           key: ${{ runner.os }}-maven-${{ hashFiles('**/pom.xml') }}

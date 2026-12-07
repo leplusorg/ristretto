@@ -55,12 +55,12 @@ jobs:
       # Required to upload the SARIF file to the security tab
       security-events: write
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 1
           persist-credentials: false
       - name: Set up JDK
-        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        uses: actions/setup-java@v6.3.0
         with:
           distribution: temurin
           java-version: 25
@@ -70,7 +70,7 @@ jobs:
         # MAVEN_OPTS), so cache it at the location the build actually uses. The
         # NVD database under it is excluded - it is cached separately below with
         # a rotating key.
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        uses: actions/cache@v6.1.0
         with:
           path: |
             .m2/repository
@@ -85,7 +85,7 @@ jobs:
         # rate-limit-prone full NVD download into a quick delta update. The
         # unique per-run key always saves the freshly-updated DB; restore-keys
         # restores the most recent previous copy as the starting point.
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        uses: actions/cache@v6.1.0
         with:
           path: .m2/repository/org/owasp/dependency-check-data
           key: dependency-check-data-${{ github.run_id }}
@@ -126,7 +126,7 @@ jobs:
         # Upload even when the previous step fails the build on a vulnerability,
         # otherwise the findings would never reach the Security tab.
         if: ${{ !cancelled() }}
-        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        uses: github/codeql-action/upload-sarif@v4.39.5
         with:
           sarif_file: target/dependency-check-report.sarif
       - name: Clean up
