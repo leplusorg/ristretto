@@ -2,12 +2,13 @@
 
 A small library of (hopefully) useful Java classes.
 
-[![Maven](https://github.com/leplusorg/ristretto/workflows/Maven/badge.svg)](https://github.com/leplusorg/ristretto/actions?query=workflow:"Maven")
-[![Publish](https://github.com/leplusorg/ristretto/workflows/Publish/badge.svg)](https://github.com/leplusorg/ristretto/actions?query=workflow:"Publish")
-[![Sigstore Signature](https://github.com/leplusorg/ristretto/workflows/PGP%20Signature%20Check/badge.svg)](https://github.com/leplusorg/ristretto/actions?query=workflow:"Sigstore%20Signature%20Check")
-[![PGP Signature](https://github.com/leplusorg/ristretto/workflows/PGP%20Signature%20Check/badge.svg)](https://github.com/leplusorg/ristretto/actions?query=workflow:"PGP%20Signature%20Check")
+[![Maven](https://github.com/leplusorg/ristretto/actions/workflows/maven.yml/badge.svg?branch=main)](https://github.com/leplusorg/ristretto/actions?query=workflow:"Maven"+branch:main)
+[![Sigstore Signature](https://github.com/leplusorg/ristretto/actions/workflows/sigstore-signature-check.yml/badge.svg?branch=main)](https://github.com/leplusorg/ristretto/actions?query=workflow:"Sigstore%20Signature%20Check"+branch:main)
+[![PGP Signature](https://github.com/leplusorg/ristretto/actions/workflows/pgp-signature-check.yml/badge.svg?branch=main)](https://github.com/leplusorg/ristretto/actions?query=workflow:"PGP%20Signature%20Check"+branch:main)
+[![Maven Central](https://github.com/leplusorg/ristretto/actions/workflows/maven-central.yml/badge.svg?branch=main)](https://github.com/leplusorg/ristretto/actions?query=workflow:"Maven%20Central"+branch:main)
+[![Maven Dependency Check](https://github.com/leplusorg/ristretto/actions/workflows/maven-dependency-check.yml/badge.svg?branch=main)](https://github.com/leplusorg/ristretto/actions?query=workflow:"Maven%20Dependency%20Check"+branch:main)
 [![Maven Central](https://img.shields.io/maven-central/v/org.leplus/ristretto)](https://search.maven.org/artifact/org.leplus/ristretto)
-[![OpenSSF Best Practices](https://bestpractices.coreinfrastructure.org/projects/10084/badge)](https://bestpractices.coreinfrastructure.org/projects/10084)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/10084/badge)](https://www.bestpractices.dev/projects/10084)
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/leplusorg/ristretto/badge)](https://securityscorecards.dev/viewer/?uri=github.com/leplusorg/ristretto)
 [![Maven Site](https://img.shields.io/badge/Maven-Site-blue)](https://leplusorg.github.io/ristretto)
 [![Javadoc](https://img.shields.io/badge/Javadoc-Site-blue)](https://leplusorg.github.io/ristretto/apidocs/org/leplus/ristretto/util/package-summary.html)
