@@ -57,7 +57,7 @@ jobs:
           IFS=$'\n\t'	
           echo "ARTIFACTS=org.leplus:${REPOSITORY}:${VERSION}" >> "${GITHUB_ENV}"
       - name: Verify signature
-        uses: docker://leplusorg/pgp-verify-jar:3.21.3@sha256:da148be2adb02ef47cb4b951a94cdc78616d1dede9cf2b5835b5ed6ff2394f4d
-        env:
-          ONLINE_KEYS: "6B1B9BE54C155617"
-          GNUPGHOME: "/home/default/.gnupg"
+        uses: leplusorg/docker-pgp-verify-jar@v3.25.0
+        with:
+          artifacts: ${{ env.ARTIFACTS }}
+          online-keys: "6B1B9BE54C155617"
