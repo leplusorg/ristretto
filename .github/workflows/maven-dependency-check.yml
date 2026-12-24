@@ -26,7 +26,7 @@ on:
     # cache eviction window (see the "Cache dependency-check NVD database" step).
     # cron has no true "every N days", so */6 resets at the start of each month;
     # the gap between runs nonetheless stays at or below 6 days.
-    - cron: "0 0 */6 * *"
+    - cron: "21 0 */6 * *"
   workflow_dispatch:
 
 permissions: {}
