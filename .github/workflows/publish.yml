@@ -76,6 +76,20 @@ jobs:
       # Maven Central on release, so restoring a cache that a less-trusted
       # workflow run could have populated would be a cache-poisoning supply
       # chain risk. Dependencies are downloaded fresh instead.
+      - name: Download Maven
+        shell: bash
+        run: |
+          set -euo pipefail
+          IFS=$'\n\t'
+          # Maven Central sometimes answers 403 to GitHub runners and mvnw
+          # only retries 5xx and 429 responses, so retry the download here.
+          for i in 1 2 3; do
+            if ./mvnw --version; then
+              exit 0
+            fi
+            sleep $((i * 20))
+          done
+          ./mvnw --version
       - name: Build
         shell: bash
         run: |
